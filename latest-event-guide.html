@@ -1,159 +1,198 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Genshin Impact Guides, Codes &amp; F2P Builds</title>
-<meta name="description" content="Redeem codes that still work, F2P team builds, and Spiral Abyss tips — everything we've tested, in one place.">
-<link rel="canonical" href="https://gamerpath.top/genshin-guides.html">
-<meta name="robots" content="index, follow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 修改了标题，专门针对这篇文章 -->
+    <title>Genshin Impact Version 4.8 Event Guide: Free Primogems & F2P Teams</title>
+    <meta name="description" content="Get all free Primogems in Version 4.8, complete event walkthroughs, and discover the best F2P teams to clear the challenges without 5-star characters.">
+    <link rel="canonical" href="https://gamerpath.top/latest-event-guide.html">
+    <meta name="robots" content="index, follow">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "Genshin Impact Guides",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Genshin Impact Codes (December 2026)", "url": "https://gamerpath.top/genshin-codes.html" },
-    { "@type": "ListItem", "position": 2, "name": "Where Free Primogems Actually Come From", "url": "https://gamerpath.top/free-primogems.html" },
-    { "@type": "ListItem", "position": 3, "name": "5 Mistakes New Players Always Make", "url": "https://gamerpath.top/new-player-mistakes.html" },
-    { "@type": "ListItem", "position": 4, "name": "Farming 10,000 Primogems: What's Realistic", "url": "https://gamerpath.top/primogem-farming.html" },
-    { "@type": "ListItem", "position": 5, "name": "5 Characters Everyone Sleeps On in 2026", "url": "https://gamerpath.top/underrated-characters.html" },
-    { "@type": "ListItem", "position": 6, "name": "Top 5 F2P Teams for Spiral Abyss", "url": "https://gamerpath.top/genshin-f2p-teams.html" },
-    { "@type": "ListItem", "position": 7, "name": "Tired of Dead Codes? How to Find Ones That Still Work", "url": "https://gamerpath.top/find-working-codes.html" },
-    { "@type": "ListItem", "position": 8, "name": "Wish Simulator: Test Your Luck Before You Spend", "url": "https://gamerpath.top/wish-simulator.html" }
-  ]
-}
-</script>
-
-<style>
-    body {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        background-color: #f8f9fa;
-        color: #374151;
-        margin: 0;
-        padding: 40px 20px;
-        display: flex;
-        justify-content: center;
+    <!-- 保留豆包写的结构化数据，对搜索引擎很友好 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Genshin Impact Version 4.8 Event Guide",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Version 4.8 Event Guide",
+          "url": "https://gamerpath.top/latest-event-guide.html"
+        }
+      ]
     }
+    </script>
 
-    .page-wrapper {
-        max-width: 850px;
-        width: 100%;
-    }
+    <!-- 下面是我为你写的排版样式，确保和首页风格一致 -->
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f8f9fa; 
+            color: #374151;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            line-height: 1.6;
+        }
 
-    header { text-align: center; margin-bottom: 25px; }
-    header h1 {
-        font-size: 22px;
-        color: #1f2937;
-        margin: 0 0 8px;
-        line-height: 1.3;
-    }
-    header p {
-        color: #6b7280;
-        font-size: 14px;
-        margin: 0;
-    }
+        .article-card {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            max-width: 800px;
+            width: 100%;
+            padding: 30px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
 
-    .guide-card {
-        background-color: #ffffff;
-        border: 1px solid #e5e7eb;
-        border-radius: 8px;
-        box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
-        padding: 12px 30px 24px;
-        margin-bottom: 30px;
-    }
+        .article-header {
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px dashed #e5e7eb;
+        }
 
-    .guide-list {
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
+        .article-header h1 {
+            font-size: 24px;
+            color: #1f2937;
+            margin-bottom: 10px;
+        }
 
-    .guide-list li {
-        padding: 16px 0;
-        border-bottom: 1px dashed #e5e7eb;
-        display: flex;
-        align-items: center;
-        font-size: 15px;
-    }
+        .article-meta {
+            font-size: 13px;
+            color: #6b7280;
+        }
 
-    .guide-list li:last-child { border-bottom: none; }
+        .alert-box {
+            background-color: #eff6ff;
+            border-left: 4px solid #3b82f6;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+            font-size: 14px;
+            color: #1e3a8a;
+        }
 
-    .guide-list li .icon {
-        margin-right: 10px;
-        font-size: 16px;
-        flex: 0 0 auto;
-    }
+        .article-content h2 {
+            font-size: 18px;
+            color: #2563eb;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
 
-    .guide-list li a {
-        text-decoration: none;
-        color: #2563eb;
-        font-weight: 600;
-        transition: color 0.2s ease;
-    }
+        .reward-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
 
-    .guide-list li a:hover,
-    .guide-list li a:focus-visible {
-        color: #1d4ed8;
-        text-decoration: underline;
-    }
+        .reward-list li {
+            padding: 10px 15px;
+            border-bottom: 1px solid #f3f4f6;
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .reward-list li:last-child {
+            border-bottom: none;
+        }
 
-    .guide-list li a:focus-visible {
-        outline: 2px solid #2563eb;
-        outline-offset: 2px;
-        border-radius: 2px;
-    }
+        .reward-list li span.highlight {
+            font-weight: bold;
+            color: #ea580c;
+        }
 
-    .guide-list li a.orange-link { color: #d97706; }
-    .guide-list li a.orange-link:hover,
-    .guide-list li a.orange-link:focus-visible { color: #b45309; }
+        .action-buttons {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
 
-    .tag-new {
-        display: inline-block;
-        background: #fee2e2;
-        color: #b91c1c;
-        font-size: 10px;
-        font-weight: 700;
-        letter-spacing: 0.4px;
-        text-transform: uppercase;
-        padding: 2px 6px;
-        border-radius: 3px;
-        margin-left: 8px;
-        vertical-align: middle;
-    }
+        .btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            padding: 12px 20px;
+            border-radius: 6px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            box-sizing: border-box;
+        }
 
-    @media (max-width: 520px) {
-        body { padding: 24px 14px; }
-        .guide-card { padding: 8px 18px 18px; }
-        header h1 { font-size: 19px; }
-        .guide-list li { font-size: 14px; }
-    }
-</style>
+        .btn-orange {
+            background-color: #f59e0b;
+            color: white;
+            border: 1px solid #d97706;
+        }
+
+        .btn-orange:hover {
+            background-color: #d97706;
+        }
+
+        .btn-blue {
+            background-color: #3b82f6;
+            color: white;
+            border: 1px solid #2563eb;
+            width: auto;
+            padding: 10px 30px;
+        }
+
+        .btn-blue:hover {
+            background-color: #2563eb;
+        }
+    </style>
 </head>
 <body>
 
-<div class="page-wrapper">
-
-    <header>
-        <h1>Genshin Impact Guides</h1>
-        <p>Codes that still work, F2P builds, and Abyss tips — all tested, nothing padded.</p>
-    </header>
-
-    <div class="guide-card">
-        <ul class="guide-list" role="list">
-            <li><span class="icon" aria-hidden="true">🎫</span><a href="genshin-codes.html">Genshin Impact Codes (December 2026): Which Ones Still Work</a></li>
-            <li><span class="icon" aria-hidden="true">💎</span><a href="free-primogems.html">Where Free Primogems Actually Come From</a></li>
-            <li><span class="icon" aria-hidden="true">⚠️</span><a href="new-player-mistakes.html">5 Mistakes New Players Always Make</a></li>
-            <li><span class="icon" aria-hidden="true">🪙</span><a href="primogem-farming.html">Farming 10,000 Primogems: What's Actually Realistic</a></li>
-            <li><span class="icon" aria-hidden="true">🌟</span><a href="underrated-characters.html">5 Characters Everyone Sleeps On in 2026</a></li>
-            <li><span class="icon" aria-hidden="true">⚔️</span><a href="genshin-f2p-teams.html">Top 5 F2P Teams for Spiral Abyss (No 5-Stars Needed)</a></li>
-            <li><span class="icon" aria-hidden="true">📖</span><a href="find-working-codes.html">Tired of Dead Codes? How to Find Ones That Still Work</a></li>
-            <li><span class="icon" aria-hidden="true">⚙️</span><a href="wish-simulator.html" class="orange-link">Wish Simulator: Test Your Luck Before You Spend</a></li>
-            <li><span class="icon" aria-hidden="true">🗺️</span><a href="version-6-event-guide.html">6.x Event Guide: Free Rewards and Which Teams to Bring</a><span class="tag-new">New</span></li>
-        </ul>
+<div class="article-card">
+    <div class="article-header">
+        <!-- 这里就是网页的大标题 -->
+        <h1>🔥 Genshin Impact Version 4.8 Event Guide: Free Primogems & F2P Teams</h1>
+        <div class="article-meta">Published on: October 26, 2026 | Author: Admin | Category: Events & Guides</div>
     </div>
 
+    <div class="article-content">
+        <p>Welcome to our complete guide for the latest Genshin Impact update! With new events arriving, it's the perfect time to stock up on Primogems for your favorite characters. Here is everything you need to know.</p>
+
+        <div class="alert-box">
+            <strong>Important:</strong> Make sure to complete the main story quest (Archon Quest) first to unlock all limited-time events. Some events might expire quickly, so don't leave them until the last day!
+        </div>
+
+        <h2>💎 Total Free Primogems This Version</h2>
+        <p>If you are a Free-to-Play (F2P) player, here is the estimated amount of Primogems you can earn:</p>
+        <ul class="reward-list">
+            <li>Daily Commissions (42 Days) <span class="highlight">2,520 Primogems</span></li>
+            <li>Spiral Abyss (3 Resets) <span class="highlight">1,800 Primogems</span></li>
+            <li>Main Events & Mini-games <span class="highlight">2,200 Primogems</span></li>
+            <li>Livestream & Maintenance Compensation <span class="highlight">600 Primogems</span></li>
+            <li>New Map Exploration & Chests <span class="highlight">~1,500 Primogems</span></li>
+        </ul>
+
+        <h2>🎯 Main Event Walkthrough: [Event Name]</h2>
+        <p>This event features a unique combat challenge. Here are the best F2P teams to clear it easily:</p>
+        <ul>
+            <li><strong>Team 1:</strong> National Team (Xiangling, Bennett, Xingqiu, Kazuha/Sucrose)</li>
+            <li><strong>Team 2:</strong> Hyperbloom (Nahida/Dendro MC, Raiden/Kuki, Xingqiu/Yelan, Flex)</li>
+        </ul>
+        <p>Make sure to use the event-specific buffs to maximize your damage output!</p>
+    </div>
+
+    <!-- 底部的两个按钮，链接可以换成你网站的其他页面 -->
+    <div class="action-buttons">
+        <a href="wish-simulator.html" class="btn btn-orange">🎲 Play Our Genshin Wish Simulator (Test Your Luck!)</a>
+        <a href="index.html" class="btn btn-blue">Explore All Guides & News ➔</a>
+    </div>
 </div>
 
 </body>
